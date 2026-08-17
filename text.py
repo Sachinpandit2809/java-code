@@ -1,0 +1,1 @@
+print("Sachin Tendulkar is a legendary cricketer from India.")
